@@ -1,6 +1,6 @@
-# 1)[FreeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
+## 1. [FreeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
 ### Вероятно, это было предсказуемо. Но причина не только в источнике анализируемых данных. Обучающая платформа freeCodeCamp сама по себе довольно популярна: около 250 тысяч звезд, более 10 тысяч форков и сотни новых пулл-реквестов каждую неделю.
-# 2)[EbookFoundation](https://github.com/EbookFoundation/free-programming-books)
+## 2. [EbookFoundation](https://github.com/EbookFoundation/free-programming-books)
 ### Часто обновляющийся список бесплатных ресурсов. Этот репозиторий представляет собой хорошо организованную подборку материалов, собранных со многих концов света. Он содержит книги, подкасты, сайты, инструменты разработки… можете продолжить сами. Однозначно, must have для тех, кто учится программированию.
-# 3)[BootsTrap](https://github.com/twbs/bootstrap)
+## 3. [BootsTrap](https://github.com/twbs/bootstrap)
 ### Гитхаб аккаунт Bootstrap — хорошо известного фреймворка для адаптивного веб-дизайна. Репозиторий содержит в основном техническую информацию, но имеет также и ссылки на другие полезные сайты. Если вы ищете более подробную документацию по этому фреймворку, обязательно посетите [getbootstrap.cogetbootstrap.comcom/)
